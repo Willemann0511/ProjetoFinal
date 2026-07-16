@@ -68,7 +68,7 @@ Ambos os modelos finais (KNN com $K=7$ e Árvore de Decisão com `max_depth=15`)
 ### Matriz de Confusão Analisada (Simulação Financeira):
 Assumindo um ticket médio de empréstimo de **R\$ 15.000,00** e uma taxa de retorno/lucro esperada de **R\$ 3.000,00** por operação de sucesso:
 
-* **Prejuízo da Árvore de Decisão (Depth=5):**
+* **Prejuízo da Árvore de Decisão (Depth=15):**
   * 502 Falsos Positivos (bons clientes bloqueados): Perda de R\$ 1.506.000,00 (Lucro cessante)
   * 558 Falsos Negativos (calotes aprovados): Perda de R\$ 8.370.000,00 (Prejuízo do valor principal)
   * **Perda Operacional Totalizada: R\$ 9.876.000,00**
@@ -88,4 +88,4 @@ O modelo recomendado para ser colocado em produção é a **Árvore de Decisão 
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+   git clone [https://github.com/Willemann0511/ProjetoFinal)
